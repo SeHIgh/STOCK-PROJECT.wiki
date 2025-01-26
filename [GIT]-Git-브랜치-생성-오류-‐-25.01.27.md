@@ -1,11 +1,12 @@
-## 문제 상황
+## ‼️ 문제 상황
+
 Git FE 및 BE 하위 브랜치 생성 시 오류 발생
 
 ``` zsh
 fatal: cannot lock ref 'refs/heads/FE/#setup/sehyeon': 'refs/heads/FE' exists; cannot create 'refs/heads/FE/#setup/sehyeon'
 ```
 
-## 문제 분석
+## 🔎 문제 분석
 
 Stack Overflow의 동일한 문제 게시글에 따르면 새로운 브랜치의 이름이 기존 브랜치 이름과 충돌할 때 발생하는 오류
 
@@ -27,7 +28,7 @@ main   # 배포용 브랜치. 최종 안정화된 코드만 포함.
         └── BE/#기능/이름     # 백엔드 개발 개별 작업 브랜치 (예: BE/#Login/juho)
 ```
 
-## 문제 해결
+## 😄 문제 해결
 
 `FE` -> `FE/main` 으로 FE 및 BE 통합 브랜치 이름 변경
 
@@ -63,3 +64,6 @@ main   # 배포용 브랜치. 최종 안정화된 코드만 포함.
     └── BE/main             # 백엔드 개발 통합 브랜치. 백엔드 개별 작업 브랜치가 이곳으로 통합됨.
         └── BE/#기능/이름     # 백엔드 개발 개별 작업 브랜치 (예: BE/#Login/juho)
 ```
+
+## 📚 참고 자료
+https://stackoverflow.com/questions/6656619/git-and-nasty-error-cannot-lock-existing-info-refs-fatal/8839866
