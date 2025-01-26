@@ -12,5 +12,3 @@
 ### Heroicons
 - Tailwind CSS 개발자들이 만든 아이콘으로 디자인 일관성 유지
 - react-icons에 비해 경량화되어 있어 번들 사이즈를 줄일 수 있음
-### MUI(Material UI)
-- 템플릿 화 된 요소들을 사용함으로써 UI 개발 기간 단축 가능
