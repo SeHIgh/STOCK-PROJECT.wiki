@@ -12,3 +12,6 @@
 ### Heroicons [☁︎](https://heroicons.com/) [★](https://github.com/tailwindlabs/heroicons)
 - Tailwind CSS 개발자들이 만든 아이콘으로 디자인 일관성 유지
 - react-icons에 비해 경량화되어 있어 번들 사이즈를 줄일 수 있음
+### Headless UI [☁︎](https://headlessui.com/)
+- Tailwind CSS로 커스텀 가능한 UI 템플릿 사용 가능
+- 많은 사용자들을 만족 시킨 UI 템플릿을 사용하여 초기 UI의 빠른 구현 가능
