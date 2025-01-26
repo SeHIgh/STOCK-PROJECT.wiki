@@ -9,6 +9,6 @@
 ### TailwindCSS [☁︎](https://tailwindcss.com/)
 - 효율적인 스타일링
 - 빠른 UI 구현
-### Heroicons [☁︎](https://heroicons.com/)
+### Heroicons [☁︎](https://heroicons.com/) [★](https://github.com/tailwindlabs/heroicons)
 - Tailwind CSS 개발자들이 만든 아이콘으로 디자인 일관성 유지
 - react-icons에 비해 경량화되어 있어 번들 사이즈를 줄일 수 있음
