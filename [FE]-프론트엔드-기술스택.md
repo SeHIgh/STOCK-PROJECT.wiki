@@ -9,6 +9,6 @@
 ### TailwindCSS
 - 효율적인 스타일링
 - 빠른 UI 구현
-### Heroicons
+### Heroicons [☁︎](https://heroicons.com/)
 - Tailwind CSS 개발자들이 만든 아이콘으로 디자인 일관성 유지
 - react-icons에 비해 경량화되어 있어 번들 사이즈를 줄일 수 있음
