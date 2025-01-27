@@ -3,6 +3,7 @@
 
 # 📚 개발 일지
 - [[FE] 프론트엔드 기술스택](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BFE%5D-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
+- [[FE] UI 구현 현황](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BFE%5D-UI-%EA%B5%AC%ED%98%84-%ED%98%84%ED%99%A9)
 
 # 🔴 트러블 슈팅
 - [[FE] 개발환경 초기 세팅 시 오류 ‐ 25.01.26](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%B4%88%EA%B8%B0-%EC%84%B8%ED%8C%85-%EC%8B%9C-%EC%98%A4%EB%A5%98-%E2%80%90-25.01.26)
