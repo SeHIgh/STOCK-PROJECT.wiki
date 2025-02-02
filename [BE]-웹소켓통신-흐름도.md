@@ -157,5 +157,5 @@ protected void handleTextMessage(WebSocketSession session, TextMessage message) 
 6️⃣ 5초마다 PING 메시지를 전송하여 연결 유지
 
 ***
-💡[참고자료]
+📚[참고자료]
 [스프링부트 웹소켓연결](https://duljji.tistory.com/61)https://duljji.tistory.com/61
