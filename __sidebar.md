@@ -6,6 +6,7 @@
 - [[FE] 🖥️ UI 구현 현황](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BFE%5D-%F0%9F%96%A5%EF%B8%8F-UI-%EA%B5%AC%ED%98%84-%ED%98%84%ED%99%A9)
 - [[BE] 한국투자증권API 사용하기](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C-api-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [[BE] WebSocket과 HTTP을 이용한 통신 차이](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%5B%EA%B0%9C%EB%85%90%EC%9D%B4%ED%95%B4%5D-WebSocket%EA%B3%BC-HTTP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%B0%A8%EC%9D%B4)
+- [[BE] 웹소켓통신 흐름도](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%EC%9B%B9%EC%86%8C%EC%BC%93%ED%86%B5%EC%8B%A0-%ED%9D%90%EB%A6%84%EB%8F%84)
 
 # 🔴 트러블 슈팅
 - [[FE] 개발환경 초기 세팅 시 오류 ‐ 25.01.26](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%B4%88%EA%B8%B0-%EC%84%B8%ED%8C%85-%EC%8B%9C-%EC%98%A4%EB%A5%98-%E2%80%90-25.01.26)
