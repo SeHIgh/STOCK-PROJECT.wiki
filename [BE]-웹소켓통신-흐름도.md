@@ -22,8 +22,7 @@ public WebSocketConnectionManager webSocketConnectionManager() {
 
 1. WebSocketConnectionManager가 웹소켓을 ws://ops.koreainvestment.com:21000/tryitout/H0STASP0에 연결함.
 2. PriceStockSocketHandler가 WebSocket 핸들러로 등록됨.
-3. 연결이 완료되면 afterConnectionEstablished()가 실행됨.
-
+3. 연결이 완료되면 afterConnectionEstablished()가 실행됨.<br>
 
 ## 2️⃣ WebSocket 연결 성공 시 초기 요청 전송
 ### 📌 PriceStockSocketHandler.java
@@ -45,7 +44,7 @@ public void afterConnectionEstablished(WebSocketSession session) throws Exceptio
 📍 흐름
 
 1. WebSocket 연결이 성공하면 afterConnectionEstablished() 실행.
-2. 세션 정보를 저장하고, buildRequest()를 호출하여 구독 요청을 보냄.
+2. 세션 정보를 저장하고, buildRequest()를 호출하여 구독 요청을 보냄.<br>
 
 
 ## 3️⃣ 구독 요청 메시지 전송
@@ -64,7 +63,7 @@ protected void buildRequest() {
 📍 흐름
 
 1. buildRequest()에서 sendSubscriptionRequest()를 호출.
-2. sendSubscriptionRequest()에서 서버에 구독 요청 JSON 메시지를 전송.
+2. sendSubscriptionRequest()에서 서버에 구독 요청 JSON 메시지를 전송.<br>
 
 
 ## 4️⃣ 서버로 구독 요청 전송
@@ -101,7 +100,7 @@ private void sendSubscriptionRequest() throws Exception {
 📍 흐름
 
 1. 서버에 보낼 JSON 메시지를 구성함.
-2. session.sendMessage()를 이용해 JSON 데이터를 서버에 전송.
+2. session.sendMessage()를 이용해 JSON 데이터를 서버에 전송.<br>
 
 
 ## 5️⃣ 서버에서 응답 수신
@@ -144,7 +143,29 @@ protected void handleTextMessage(WebSocketSession session, TextMessage message) 
 📍 흐름
 
 1. 5초마다 sendPingMessage()가 실행됨.
-2. WebSocket 세션이 열려 있으면 PINGPONG 메시지를 전송하여 연결 유지.
+2. WebSocket 세션이 열려 있으면 PINGPONG 메시지를 전송하여 연결 유지.<br>
+
+
+## 6️⃣ 5초마다 PING 메시지를 보내 연결 유지
+### 📌 WebSocket Ping 유지 로직
+```
+@Scheduled(fixedRate = 5000)
+public void sendPingMessage() {
+    try {
+        if (session != null && session.isOpen()) {
+            String pingMessage = "{\"header\":{\"tr_id\":\"PINGPONG\"}}";
+            session.sendMessage(new TextMessage(pingMessage));
+            logger.info("📤 PING 메시지 전송");
+        }
+    } catch (Exception e) {
+        logger.error("❌ PING 메시지 전송 실패", e);
+    }
+}
+```
+📍 흐름
+
+1. 5초마다 sendPingMessage()가 실행됨.
+2. WebSocket 세션이 열려 있으면 PINGPONG 메시지를 전송하여 연결 유지.<br>
 
 
 ***
