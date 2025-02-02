@@ -158,4 +158,4 @@ protected void handleTextMessage(WebSocketSession session, TextMessage message) 
 
 ***
 ## 📚참고자료
-[스프링부트 웹소켓연결](https://duljji.tistory.com/61)https://duljji.tistory.com/61
+[스프링부트 웹소켓연결] https://duljji.tistory.com/61)https://duljji.tistory.com/61
