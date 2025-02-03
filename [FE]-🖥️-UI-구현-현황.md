@@ -2,20 +2,24 @@
 ### 1-1. 메인 페이지 `25.01.26(일)`
 `(사이트 접속 시 처음 화면)`
 
-<img width="791" alt="image" src="https://github.com/user-attachments/assets/187f5ce1-9cfd-490f-bdd7-dfd62544d8fd" />
+<img width="791" alt="image" src="https://github.com/user-attachments/assets/50717d6f-7d5c-45d4-a221-e14de8dc1406" />
 
 ## 2. 계정
 ### 2-1. 로그인 페이지 `25.01.26(일)`
 `(메인화면에서 "로그인" & "처음이 아니에요->" 클릭 시 이동)`
 
-<img width="791" alt="image" src="https://github.com/user-attachments/assets/d87f5845-8db5-4446-bdf6-882fb627ac8a" />
+<img width="791" alt="image" src="https://github.com/user-attachments/assets/dd6db4f3-db38-4239-99c8-ab1f9405dc09" />
 
 ### 2-2. 회원가입 페이지
 `("메인화면/시작하기" & "로그인/회원가입" 클릭 시 이동)`
 
-[구현 예정]
+<img width="791" alt="image" src="https://github.com/user-attachments/assets/fc95dabc-e017-4a2a-a972-5cd3ee69cc59" />
 
 ### 2-3. 계정 찾기 페이지
 `("로그인/아이디∙비밀번호 찾기" 클릭 시 이동)`
 
-[구현 예정]
+#### 아이디 찾기
+<img width="791" alt="image" src="https://github.com/user-attachments/assets/7a088915-79a8-459b-bca6-aae6f0a931e3" />
+
+#### 비밀번호 찾기
+<img width="791" alt="image" src="https://github.com/user-attachments/assets/40a8fb34-38f9-471e-a6c7-3e8850c9828e" />
