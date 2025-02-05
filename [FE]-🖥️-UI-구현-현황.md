@@ -11,7 +11,7 @@
 
 #### 1-2-1. 메인 레이아웃 : 최하단 (footer) `25.02.03(월)`
 `(최하단 컴포넌트)`
-<img width="1470" alt="image" src="https://github.com/user-attachments/assets/f1ff8994-e7e7-415a-ab72-1436ec433ea0" />
+<img width="1470" alt="image" src="https://github.com/user-attachments/assets/6ae90e99-9636-4f7a-9d7a-c150e01fca41" />
 
 ## 2. 계정
 ### 2-1. 로그인 페이지 `25.01.26(일) - 02.03(월)`
