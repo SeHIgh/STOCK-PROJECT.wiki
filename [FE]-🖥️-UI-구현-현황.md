@@ -5,7 +5,7 @@
 <img width="1538" alt="image" src="https://github.com/user-attachments/assets/7bfb56b2-9f2e-44a7-9b2e-2c7d41ba4fad" />
 
 
-### 1-2. 메인 페이지 `25.01.26(일)`
+### 1-2. 메인 페이지 `25.02.08(토)`
 `(로그인 성공 시 화면)`
 
 `(주가 지수 & 실시간 환율 & 주요 뉴스)`
