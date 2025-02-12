@@ -8,6 +8,7 @@
 - [[BE] WebSocket과 HTTP을 이용한 통신 차이](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%5B%EA%B0%9C%EB%85%90%EC%9D%B4%ED%95%B4%5D-WebSocket%EA%B3%BC-HTTP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%86%B5%EC%8B%A0%EC%9D%98-%EC%B0%A8%EC%9D%B4)
 - [[BE] 웹소켓통신 흐름도](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%EC%9B%B9%EC%86%8C%EC%BC%93%ED%86%B5%EC%8B%A0-%ED%9D%90%EB%A6%84%EB%8F%84)
 - [[BE] csv파일 DB저장](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-csv-%ED%8C%8C%EC%9D%BC-%EC%9D%BD%EA%B3%A0-DB-%EC%A0%80%EC%9E%A5-%E2%80%90-%EC%A3%BC%EC%8B%9D-%EC%A2%85%EB%AA%A9%EC%BD%94%EB%93%9C-%EC%A1%B0%ED%9A%8C)
+- [[BE] Selenium을 이용한 크롤링 방법](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-Selenium%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%81%AC%EB%A1%A4%EB%A7%81-%EB%B0%A9%EB%B2%95)
 - [[API] 필요 API 목록 정리](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BAPI%5D-%ED%95%84%EC%9A%94-API-%EB%AA%A9%EB%A1%9D-%EC%A0%95%EB%A6%AC)
 
 # 🔴 트러블 슈팅
