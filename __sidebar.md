@@ -12,6 +12,7 @@
 - [[API] 필요 API 목록 정리](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BAPI%5D-%ED%95%84%EC%9A%94-API-%EB%AA%A9%EB%A1%9D-%EC%A0%95%EB%A6%AC)
 - [웹소켓 프론트 및 백 통신 방법](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%A0%ED%8A%B8-%EB%B0%8F-%EB%B0%B1-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EB%B2%95)
 - [[BE] 개발 환경 설정](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
+- [[FE] 개발 환경 설정](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 # 🔴 트러블 슈팅
 - [[FE] 개발환경 초기 세팅 시 오류 ‐ 25.01.26](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BFE%5D-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%B4%88%EA%B8%B0-%EC%84%B8%ED%8C%85-%EC%8B%9C-%EC%98%A4%EB%A5%98-%E2%80%90-25.01.26)
 - [[GIT] Git 브랜치 생성 오류 ‐ 25.01.27](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BGIT%5D-Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%83%9D%EC%84%B1-%EC%98%A4%EB%A5%98-%E2%80%90-25.01.27)
