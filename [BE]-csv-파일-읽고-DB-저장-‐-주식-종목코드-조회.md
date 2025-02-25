@@ -113,6 +113,9 @@ public class StockInfo {
 ```
 
 ## ️️➡️DB에 저장된 CSV파일
+[stock_list.csv](https://github.com/user-attachments/files/18952657/stock_list.csv)
+
+
 ![image](https://github.com/user-attachments/assets/cf3f6727-ce27-4a34-aa99-8bfc6c082ff0)
 
 이 DB를 통해 종목검색 & 종목코드조회가 가능함.
