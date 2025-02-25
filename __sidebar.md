@@ -9,6 +9,7 @@
 - [[BE] 웹소켓통신 흐름도](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%EC%9B%B9%EC%86%8C%EC%BC%93%ED%86%B5%EC%8B%A0-%ED%9D%90%EB%A6%84%EB%8F%84)
 - [[BE] csv파일 DB저장](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-csv-%ED%8C%8C%EC%9D%BC-%EC%9D%BD%EA%B3%A0-DB-%EC%A0%80%EC%9E%A5-%E2%80%90-%EC%A3%BC%EC%8B%9D-%EC%A2%85%EB%AA%A9%EC%BD%94%EB%93%9C-%EC%A1%B0%ED%9A%8C)
 - [[BE] Selenium을 이용한 크롤링 방법](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-Selenium%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%81%AC%EB%A1%A4%EB%A7%81-%EB%B0%A9%EB%B2%95)
+- [[BE] 데이터 복호화](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%ED%98%B8%ED%99%94) 
 - [[API] 필요 API 목록 정리](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BAPI%5D-%ED%95%84%EC%9A%94-API-%EB%AA%A9%EB%A1%9D-%EC%A0%95%EB%A6%AC)
 - [웹소켓 프론트 및 백 통신 방법](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%ED%94%84%EB%A1%A0%ED%8A%B8-%EB%B0%8F-%EB%B0%B1-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EB%B2%95)
 - [[BE] 개발 환경 설정](https://github.com/SeHIgh/STOCK-PROJECT/wiki/%5BBE%5D-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
